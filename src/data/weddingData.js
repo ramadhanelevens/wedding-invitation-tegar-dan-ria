@@ -30,7 +30,7 @@ export const weddingData = {
       fullName: 'Ria Devi Nurchayani',
       shortName: 'Ria',
       birthOrder: 'Putri pertama dari',
-      parents: 'Bapak Saroni & Ibu Prikhayati',
+      parents: 'Bapak Saroni (Alm.) & Ibu Prikhayati',
       origin: 'Tegal',
       photo: '/images/bride-ria.jpg',
       instagram: '@riaanurrr_',
